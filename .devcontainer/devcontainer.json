@@ -1,0 +1,11 @@
+{
+    "name": "Workshop",
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
+    "features": {
+      "ghcr.io/devcontainers/features/node:1": {
+        "version": "20"
+      }
+    },
+    "postCreateCommand": "npm install -g @anthropic-ai/claude-code",
+    "remoteUser": "vscode"
+  }
